@@ -1,6 +1,6 @@
 cask "meetingintro" do
-  version "2.24.1"
-  sha256 "8406c0e4e2c12bd9b55a2e473a12bc2331d5fd83b56b0de0745a21aecba4250e"
+  version "2.25.0"
+  sha256 "24431ec896ff2ee0ccf9e6f2e806db2a33b2da8dbf8e49c7bb28b87839f29516"
 
   url "https://github.com/templegit9/MeetingIntro/releases/download/v#{version}/MeetingIntro-#{version}.zip"
   name "MeetingIntro"
